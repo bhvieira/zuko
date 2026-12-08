@@ -1,5 +1,6 @@
 r"""Parameterized flows and transformations."""
 
+from .actnorm import ActNormTransform
 from .autoregressive import MAF, MaskedAutoregressiveTransform
 from .continuous import CNF, FFJTransform
 from .core import (
